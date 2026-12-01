@@ -1,0 +1,1 @@
+import s from"./BVlYUumP.js";import{m as o,l as m,L as u,B as f}from"./Dj5PkskS.js";import"./BmlbPuZL.js";const l=o({name:"Markdown",extends:s,setup(t){const{parent:e}=m(),{between:n,default:a}=u(),r=f(()=>typeof t.unwrap=="string"?t.unwrap.split(" "):["*"]);return{fallbackSlot:a,tags:r,between:n,parent:e}}});export{l as default};
